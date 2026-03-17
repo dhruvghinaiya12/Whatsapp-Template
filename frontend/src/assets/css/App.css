@@ -1,0 +1,246 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+@import url("https://fonts.googleapis.com/css2?family=DM+Sans:ital,wght@0,400;0,500;0,700;1,400;1,500;1,700&display=swap");
+
+body {
+	font-family: "DM Sans", sans-serif;
+}
+
+option {
+	color: black;
+}
+ul,
+ol,
+dl {
+	margin-bottom: 0 !important;
+	padding-left: 0 !important;
+}
+
+p {
+	margin-bottom: 0 !important;
+}
+
+.pagination {
+	display: flex;
+	justify-content: flex-end;
+	padding: 10px 0;
+}
+
+.pagination li {
+	display: inline;
+	margin: 0 5px;
+}
+
+.pagination li a {
+	padding: 5px 13px;
+	border: 1px solid #ddd;
+	text-decoration: none;
+	color: black;
+}
+
+.pagination li a:hover {
+	background-color: #ddd;
+}
+
+.pagination li.selected a:hover {
+	color: #fff !important;
+}
+
+.pagination li.active a {
+	background-color: #03367f;
+	color: white;
+	border: 1px solid black;
+}
+.pagination li.active a:hover {
+	background-color: #03367f;
+	color: white;
+	
+}
+
+.pagination li.selected a {
+	background-color: #03367f !important;
+	color: white;
+
+}
+
+.pagination .disabled a {
+	color: #ddd;
+	border: 1px solid #ddd;
+	cursor: not-allowed;
+}
+
+.loaderAdd {
+	width: 100%;
+	height: 100%;
+	background-color: rgba(255, 255, 255, 0.6);
+	backdrop-filter: blur(10px);
+	position: fixed;
+	top: 0;
+	left: 0;
+	z-index: 99999;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+}
+
+.loaderAdd .loader_line {
+	position: relative;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	width: 170px;
+	height: 170px;
+}
+
+.loaderAdd .loader_line::after {
+	content: '';
+	position: absolute;
+	top: 0;
+	left: 0;
+	width: 100%;
+	height: 100%;
+	border: 2px dashed #03367f;
+	border-radius: 50%;
+	animation: round 5s linear infinite;
+}
+
+@keyframes round {
+	100% {
+		transform: rotate(360deg);
+	}
+}
+
+.patient_dropdown .dropdown-toggle::after {
+	position: absolute;
+	right: 15px;
+	top: 17px;
+}
+
+.patient1_dropdown .dropdown-toggle::after {
+	position: absolute;
+	right: 10px;
+	top: 17px;
+}
+
+.dropdown-menu.show :hover {
+	/* background-color: #03367f !important; */
+	/* color: white; */
+	border-radius: 5px;
+}
+
+.dropdown-menu.show :focus {
+	background-color: #03367f;
+}
+
+.dropdown-menu.show {
+	padding-top: 0px;
+	padding-bottom: 0px;
+}
+
+.custom-dropdown-menu {
+	position: fixed !important;
+	z-index: 1060 !important;
+	box-shadow: 0px 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+.action_menu {
+	position: relative !important;
+	right: 0;
+	overflow: visible !important;
+}
+
+.dropdown-toggle::after {
+	display: none !important;
+}
+
+/* .table-bordered {
+	border: 1px solid rgb(132, 132, 132);
+	border-collapse: collapse;
+  } */
+
+/* .table-bordered th, .table-bordered td {
+	border: 1px solid rgb(132, 132, 132);
+  } */
+
+/* .table-bordered td {
+	text-align: center;
+}
+
+.table-bordered th {
+	text-align: center;
+} */
+.modal-header{
+background-color: #03367f !important;
+color: #fff !important;
+}
+.chart-wrapper canvas {
+	height: 500px !important;
+}
+
+.form-check-input:checked {
+	background-color: #03367f !important;
+	border-color: #03367f !important;
+}
+
+/* .image_slider .owl-theme .owl-nav{
+	position: absolute;
+	top: 50%;
+	transform: translateY(-50%);
+} */
+
+.magnifier img{
+	height:600px;
+	object-fit: cover;
+	object-position: top;
+}
+
+.transform-component-module_wrapper__SPB86,.transform-component-module_content__FBWxo{
+	height: 100% !important;
+	width: 100% !important;
+}
+
+@media print {
+	body * {
+	  visibility: hidden; /* Hide everything initially */
+	}
+	.print-ready, .print-ready * {
+	  visibility: visible; /* Show the content you want to print */
+	}
+	
+	/* Ensure the footer stays on the same page */
+	.footer {
+	  background-color: #03367f !important; /* Ensure the background color prints */
+	  page-break-inside: avoid; /* Avoid breaking the footer across pages */
+	}
+	
+	/* Avoid page break inside certain blocks */
+	.print-ready {
+	  position: relative;
+	  page-break-inside: avoid;
+	  width: 100%;
+	  max-width: 595pt;
+	  min-height: 842pt;
+	}
+  }
+  .css-t3ipsp-control{
+	box-shadow: none !important;
+  }
+.css-t3ipsp-control:hover{
+	border-color: #03367f !important;	
+	outline: 0 !important;
+}
+
+.image_modal .modal-dialog.modal-xl{
+	max-width: 90vw !important;
+}
+	
+/* country code dropdown  */
+.react-tel-input .country-list .country-name {
+    /* margin-right: 27px; */
+    margin-left: 25px;
+}
+.react-tel-input .country-list .flag {
+    margin-right: 7px;
+    margin-top: 5px !important;
+}

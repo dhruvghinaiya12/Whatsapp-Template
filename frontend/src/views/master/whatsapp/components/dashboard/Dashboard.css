@@ -1,0 +1,44 @@
+/* Dashboard.css */
+body {
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, sans-serif;
+}
+
+.text-green-500 {
+  color: #2ecc71;
+}
+
+.text-red-500 {
+  color: #e74c3c;
+}
+
+.btn-link {
+  text-decoration: none;
+  padding: 0;
+  font-weight: normal;
+}
+
+.btn-success {
+  background-color: #2ecc71;
+  border-color: #2ecc71;
+}
+
+.btn-success:hover {
+  background-color: #27ae60;
+  border-color: #27ae60;
+}
+
+@keyframes slideFadeDown {
+  0% {
+    opacity: 0;
+    transform: translateY(-20px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-slideFadeDown {
+  animation: slideFadeDown 0.3s ease-out;
+}
